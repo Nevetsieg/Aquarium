@@ -1,0 +1,187 @@
+[
+  {
+    "file": "Blue-tang.glb",
+    "name": "蓝吊",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9548869913816379,
+    "bytes": 4030184
+  },
+  {
+    "file": "Yellow-tang.glb",
+    "name": "黄吊",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9690515707212943,
+    "bytes": 4030120
+  },
+  {
+    "file": "Clownfish.glb",
+    "name": "公子小丑",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9612037374319662,
+    "bytes": 4030268
+  },
+  {
+    "file": "Anthias.glb",
+    "name": "海金鱼",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9520657995656954,
+    "bytes": 3992220
+  },
+  {
+    "file": "Green-chromis.glb",
+    "name": "青绿光鳃雀鲷",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9656022018518806,
+    "bytes": 3992300
+  },
+  {
+    "file": "Bannerfish.glb",
+    "name": "马夫鱼",
+    "bones": 20,
+    "triangles": 34264,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9620568170975952,
+    "bytes": 4316480
+  },
+  {
+    "file": "Six-line-wrasse.glb",
+    "name": "六线龙",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9679286138461247,
+    "bytes": 5096860
+  },
+  {
+    "file": "Flame-angelfish.glb",
+    "name": "火焰神仙",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9697128492535458,
+    "bytes": 3992088
+  },
+  {
+    "file": "Royal-gramma.glb",
+    "name": "皇家草莓",
+    "bones": 20,
+    "triangles": 31184,
+    "clips": [
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "finEnergy": 0.9717001734077068,
+    "bytes": 3992268
+  },
+  {
+    "file": "Honeycomb-moray.glb",
+    "name": "蜂巢海鳝",
+    "bones": 34,
+    "triangles": 97332,
+    "clips": [
+      "Breathe"
+    ],
+    "bytes": 3748364
+  },
+  {
+    "file": "Reef-crab.glb",
+    "name": "珊瑚蟹",
+    "bones": 56,
+    "triangles": 60676,
+    "clips": [
+      "Walk_InPlace",
+      "Walk_Travel",
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "bytes": 3672736
+  },
+  {
+    "file": "Cleaner-shrimp.glb",
+    "name": "蓝晶虾",
+    "bones": 125,
+    "triangles": 90420,
+    "clips": [
+      "Walk_InPlace",
+      "Walk_Travel",
+      "Swim_InPlace",
+      "Swim_Travel"
+    ],
+    "bytes": 6019688
+  },
+  {
+    "file": "Sea-cucumber.glb",
+    "name": "刺参",
+    "bones": 31,
+    "triangles": 50616,
+    "clips": [
+      "Reef"
+    ],
+    "bytes": 2306700
+  },
+  {
+    "file": "Sea-star.glb",
+    "name": "海星",
+    "bones": 32,
+    "triangles": 24080,
+    "clips": [
+      "Reef"
+    ],
+    "bytes": 1204104
+  },
+  {
+    "file": "Giant-clam.glb",
+    "name": "五爪贝",
+    "bones": 4,
+    "triangles": 34816,
+    "clips": [
+      "Reef"
+    ],
+    "bytes": 1307720
+  },
+  {
+    "file": "Blue-jellyfish.glb",
+    "name": "蓝水母",
+    "bones": 690,
+    "triangles": 139840,
+    "clips": [
+      "Pulse_InPlace",
+      "Pulse_Travel"
+    ],
+    "bytes": 18913964
+  }
+]

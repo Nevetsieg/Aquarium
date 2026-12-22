@@ -1,0 +1,24 @@
+{
+  "name": "aquarium2",
+  "version": "1.0.0",
+  "description": "Three.js reef aquarium",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "node scripts/build.mjs && node tests/physics.test.mjs && node tests/tentacles.test.mjs && node tests/eddies.test.mjs && node tests/jellyfish.test.mjs && node tests/rubble.test.mjs && node tests/motion.test.mjs && node tests/blue-fit.mjs && node tests/interaction.test.mjs && node tests/habitat.test.mjs && node tests/browser.test.mjs && node tests/anemone-controls.test.mjs && node scripts/tour.mjs --smoke",
+    "sand": "node scripts/sand.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "tour": "node scripts/tour.mjs",
+    "models": "node scripts/export-models.mjs && node tests/models.test.mjs",
+    "models:test": "node tests/models.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.180.0"
+  }
+}
