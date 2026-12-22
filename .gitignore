@@ -6,3 +6,7 @@ output/
 .env.*
 !.env.example
 *.tmp
+desktop/sdk/
+desktop/dist/
+desktop/*.nupkg
+desktop-webview.nupkg
